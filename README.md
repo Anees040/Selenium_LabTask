@@ -434,12 +434,11 @@ All dependencies listed in `package.json`
 ## Author Information
 
 **Name:** Muhammad Anees  
-**Email:** sp23-bse-030@isbstudent.comsats.edu.pk  
-**Student ID:** BSE-30  
+**Email:** sp23-bse-030@isbstudent.comsats.edu.pk    
 **Institution:** COMSATS University Islamabad  
 **Repository:** https://github.com/Anees040/Selenium_LabTask/
 
 ---
 
-**Last Updated:** April 10, 2026  
-*This documentation is provided as part of CSE 482 - Automated Software Testing Laboratory coursework.*
+**Last Updated:** April 11, 2026  
+*This documentation is provided as part of Automated Software Testing Laboratory coursework.*
