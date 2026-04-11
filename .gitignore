@@ -1,0 +1,211 @@
+# ========================================
+# MAVEN BUILD AND DEPENDENCIES
+# ========================================
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# Maven
+pom.xml.bak
+pom.xml.tag
+pom.xml.releaseBackup
+release.properties
+*.pom
+*.classpath
+*.prefs
+.project
+.settings/
+.factorypath
+
+# ========================================
+# IDE CONFIGURATION FILES
+# ========================================
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+.gradle
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/
+private/
+build/
+dist/
+nbdist/
+.nb-gradle
+
+# STS (Spring Tool Suite)
+.sts4-cache/
+
+# ========================================
+# OS SPECIFIC FILES
+# ========================================
+
+# Windows
+Thumbs.db
+*.lnk
+*.exe
+_pycache_/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+.Trash
+.nfs*
+
+# ========================================
+# LOG FILES
+# ========================================
+
+*.log
+logs/
+test-results/
+test-output/
+
+# ========================================
+# TEST REPORTS AND SCREENSHOTS
+# ========================================
+
+target/screenshots/
+target/reports/
+test-reports/
+failed-tests/
+*.html
+allure-results/
+allure-report/
+
+# ========================================
+# TEMPORARY FILES
+# ========================================
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.~*
+.#*
+#*#
+
+# ========================================
+# CHROMEDRIVER AND DRIVER FILES
+# ========================================
+
+# Note: drivers/chromedriver.exe should be downloaded manually
+# and not committed to repository for file size reasons
+drivers/*.exe
+drivers/*.dmg
+drivers/*.zip
+webdrivers/
+selenium-server-standalone*
+
+# ========================================
+# NODE MODULES (if using npm alongside)
+# ========================================
+
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ========================================
+# GRADLE (if using Gradle instead of Maven)
+# ========================================
+
+gradle/
+.gradle/
+gradlew
+gradlew.bat
+build/
+
+# ========================================
+# DATABASE FILES
+# ========================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+
+# ========================================
+# CONFIGURATION SECRETS
+# ========================================
+
+config/secrets.properties
+config/local.properties
+.env
+.env.local
+credentials.json
+
+# ========================================
+# BACKUP FILES
+# ========================================
+
+*.bak
+*.backup
+*.orig
+*.sav
+*.save
+*.old
+
+# ========================================
+# COVERAGE REPORTS
+# ========================================
+
+coverage/
+jacoco/
+*.ec
+*.exec
+
+# ========================================
+# CUSTOM PROJECT FILES
+# ========================================
+
+# Keep test files, source, and pom.xml
+# DO NOT ignore these:
+!pom.xml
+!src/
+!tests/
+!config/
+!utilities/
+!*.java
+!README.md
+!.gitignore
+
+# Note for Lab Submission:
+# Before submitting, ensure you have:
+# 1. pom.xml (Maven configuration)
+# 2. tests/DarazAutomationTest.java (Main test class)
+# 3. tests/TestRunner.java (Test execution runner)
+# 4. README.md (Documentation)
+# 5. config/test.properties (Configuration)
+#
+# Download ChromeDriver separately from:
+# https://chromedriver.chromium.org/
+# Place it in: Lab_Selenium/drivers/chromedriver.exe
+#
+# DO NOT include in submission:
+# - target/ folder (generated during build)
+# - .idea/ or .vscode/ (IDE files)
+# - drivers/ folder (if including ChromeDriver)
+# - *.log files (test logs)
