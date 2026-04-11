@@ -7,6 +7,16 @@
 
 This Java Selenium WebDriver automation test suite contains **5 comprehensive test cases** for testing the Daraz.pk e-commerce website (https://www.daraz.pk/). The project uses industry-standard tools and follows best practices for test automation.
 
+### Current Working Run Path (April 2026)
+
+The project includes a browser-visible Node.js automation path that is currently the fastest to run on this machine:
+
+- Main runnable file: `tests/daraz_test.js`
+- Run command: `node tests/daraz_test.js`
+- NPM shortcut: `npm test`
+
+This path opens a real browser window and performs the 5 automation flows visually.
+
 ---
 
 ## Test Cases Summary
