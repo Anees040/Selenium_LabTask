@@ -1,0 +1,16 @@
+{
+  "name": "daraz-automation-tests",
+  "version": "1.0.0",
+  "description": "Daraz.pk E-commerce Automation Tests with Real Browser - CSE 482 Lab",
+  "main": "tests/daraz_test.js",
+  "scripts": {
+    "test": "node tests/daraz_test.js",
+    "start": "node tests/daraz_test.js"
+  },
+  "keywords": ["testing", "daraz", "automation", "puppeteer", "selenium"],
+  "author": "CSE 482 Student",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.6.0"
+  }
+}
