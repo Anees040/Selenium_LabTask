@@ -1,5 +1,9 @@
 # Daraz.pk Selenium Automation Testing
-## CSE 482 - Automated Software Testing Lab
+
+**Course**: CSE 482 - Automated Software Testing Lab  
+**Author**: Muhammad Anees  
+**Date**: April 10, 2026  
+**Status**: Personal Work
 
 ---
 
@@ -303,7 +307,17 @@ If Daraz.pk website structure changes, update the helper methods:
 
 ---
 
-## Author
-Generated for: **CSE 482 - Automated Software Testing Lab**
-Date: 2024
-Framework: Selenium WebDriver 3.x with JUnit 4
+## Document Information
+
+| Field | Value |
+|-------|-------|
+| **Author** | Muhammad Anees |
+| **Created** | April 10, 2026 |
+| **Course** | CSE 482 - Automated Software Testing Lab |
+| **Project Type** | Personal Work - Selenium Automation Suite |
+| **Framework** | Selenium WebDriver 3.x with JUnit 4 |
+| **Target Application** | Daraz.pk E-commerce Platform |
+
+---
+
+*This is a formal project documentation. All content is authored by Muhammad Anees and intended for academic purposes.*
